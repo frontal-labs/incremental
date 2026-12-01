@@ -50,10 +50,10 @@
     }
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.7",
-    "@types/node": "22.20.5",
-    "nx": "^24.0.6",
+    "@biomejs/biome": "^2.6.9",
+    "@types/node": "22.20.7",
+    "nx": "^24.1.0",
     "tsc-rs": "0.8.0",
-    "turbo": "^2.11.11"
+    "turbo": "^2.11.13"
   }
 }
